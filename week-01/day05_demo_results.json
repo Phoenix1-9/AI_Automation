@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "expected": "complaint",
+    "outputs": [
+      "complaint",
+      "complaint"
+    ]
+  },
+  {
+    "id": 2,
+    "expected": "info_request",
+    "outputs": [
+      "info_request",
+      "info_request"
+    ]
+  },
+  {
+    "id": 3,
+    "expected": "support_request",
+    "outputs": [
+      "support_request",
+      "support_request"
+    ]
+  },
+  {
+    "id": 4,
+    "expected": "unknown",
+    "outputs": [
+      "unknown"
+    ]
+  },
+  {
+    "id": 5,
+    "expected": "complaint",
+    "outputs": [
+      "complaint",
+      "complaint",
+      "complaint"
+    ]
+  },
+  {
+    "id": 6,
+    "expected": "support_request",
+    "outputs": [
+      "support_request",
+      "complaint"
+    ]
+  },
+  {
+    "id": 7,
+    "expected": "info_request",
+    "outputs": [
+      "info_request",
+      "info_request"
+    ]
+  },
+  {
+    "id": 8,
+    "expected": "unknown",
+    "outputs": [
+      "info_request",
+      "info_request",
+      "info_request"
+    ]
+  },
+  {
+    "id": 9,
+    "expected": "info_request",
+    "outputs": [
+      "info_request"
+    ]
+  },
+  {
+    "id": 10,
+    "expected": "complaint",
+    "outputs": [
+      "format_error",
+      "unknown",
+      "format_error"
+    ]
+  },
+  {
+    "id": 11,
+    "expected": "support_request",
+    "outputs": [
+      "unknown",
+      "unknown",
+      "unknown"
+    ]
+  },
+  {
+    "id": 12,
+    "expected": "unknown",
+    "outputs": [
+      "unknown",
+      "unknown"
+    ]
+  }
+]

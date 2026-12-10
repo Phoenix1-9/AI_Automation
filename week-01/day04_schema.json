@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {"type": ["string", "null"]},
+    "category": {"type": "string", "enum": ["complaint", "info_request", "support_request", "unknown"]},
+    "priority": {"type": "string", "enum": ["low", "medium", "high"]},
+    "summary": {"type": "string", "maxLength": 200}
+  },
+  "required": ["name", "category", "priority", "summary"],
+  "additionalProperties": false
+}
